@@ -1,0 +1,14 @@
+/* Energy edition additions on top of styles.css and looks.css */
+.cases .case-opt { flex-direction: row; align-items: center; gap: 12px; flex-wrap: wrap; }
+.cases .case-opt b { flex: 1; }
+.cases .case-opt > span:last-child { flex-basis: 100%; }
+.cicon { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; background: var(--sage); color: var(--ink); flex: none; }
+.cicon svg { width: 22px; height: 22px; }
+.case-opt.on .cicon { background: var(--ink); color: #fff; }
+.lookpick + .lookpick { margin-left: 2px; }
+@media (max-width: 860px) { .top-links .lookpick span { display: none; } }
+@media (max-width: 600px) { #casepick { max-width: 96px; } #lookpick { max-width: 96px; } }
+html[data-look=bench] .howto::after { content: ' Source: case model with invented assumptions; public facts as cited.'; }
+.step.th .n::before, .step.th .n::after { content: '' !important; }
+html[data-look=bench] .thesis-ex .howto::after { content: ' Source: Costa (2014), UFMG, tables 8-24 and 8-25.'; }
+@media (max-width: 600px) { .lookpick:has(#lookpick) { display: none; } #casepick { max-width: 130px; } }
